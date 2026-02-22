@@ -2049,6 +2049,7 @@ function updateGeometryInputs() {
   }
 }
 
+// The Cube Root function
 function cubeRootResult() {
   if (currentExpression.length === 0) return;
   const num = parseFloat(currentExpression);
@@ -2062,6 +2063,7 @@ function cubeRootResult() {
   right = "";
   updateResult();
 }
+
 
 
 // ============================================
